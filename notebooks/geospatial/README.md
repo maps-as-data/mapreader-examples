@@ -11,6 +11,7 @@ These subdirectories contain jupyter notebooks that use MapReader for different 
 | classification_one_inch_maps  | Patch Classification| Historical Maps | https://cloud.maptiler.com/tiles/uk-osgb63k1885/ | Classify patches from OS 1-inch maps | MapReader patch output | None (created in notebook) | (no paper)| Kasra Hosseini, Rosie Wood |
 | context_classification_one_inch_maps | Patch Classification: Context Model | Historical Maps | https://cloud.maptiler.com/tiles/uk-osgb63k1885/ | Classify patches from OS 1-inch maps using context models | MapReader patch outputs | None (created in notebook) | (no paper) | Rosie Wood |
 |text_spotting_one_inch_maps | Text Spotting | Historical Maps | https://cloud.maptiler.com/tiles/uk-osgb63k1885/ | Detect & Recognize text on OS 1-inch maps | MapReader patch outputs | https://github.com/rwood-97/DeepSolo/tree/dev and https://github.com/rwood-97/DPText-DETR | (no paper) | Rosie Wood |
+| input_options | Download & Load | Historical Maps (IIIF, local files, XYZ tiles) | https://github.com/allmaps/iiif-map-collections and https://maps.nls.uk/geo/explore/ | Walk through each way of getting maps into MapReader (one/many IIIF maps, local files, tile servers) and check the rights of IIIF sources | MapReader `MapImages` | None | (no paper) | Kalle Westerling |
 <!--| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |-->
 
 
