@@ -14,6 +14,12 @@ notebooks/geospatial/text_spotting_one_inch_maps/*/*
 notebooks/geospatial/iiif_download/*
 !notebooks/geospatial/iiif_download/Pipeline.ipynb
 
+# input options
+notebooks/geospatial/input_options/*
+!notebooks/geospatial/input_options/input_options.ipynb
+!notebooks/geospatial/input_options/find_iiif_sources.py
+!notebooks/geospatial/input_options/iiif_sources.csv
+
 # classification mnist
 notebooks/non-geospatial/classification_mnist/*
 !notebooks/non-geospatial/classification_mnist/Pipeline.ipynb
